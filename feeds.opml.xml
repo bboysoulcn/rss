@@ -2,7 +2,7 @@
 <opml xmlns:frss="https://freshrss.org/opml" version="2.0">
   <head>
     <title>FreshRSS</title>
-    <dateCreated>Mon, 16 Nov 2026 07:31:00 +0800</dateCreated>
+    <dateCreated>Mon, 23 Nov 2026 07:30:20 +0800</dateCreated>
   </head>
   <body>
     <outline text="国内博客">
@@ -42,7 +42,7 @@
       <outline text="Blog on moddedbear.com" type="rss" xmlUrl="https://moddedbear.com/blog/index.xml" htmlUrl="https://moddedbear.com/blog/" description="Recent content in Blog on moddedbear.com"/>
       <outline text="blog.fidelramos.net" type="rss" xmlUrl="https://blog.fidelramos.net/feeds/en.atom.xml" htmlUrl="https://blog.fidelramos.net/"/>
       <outline text="Blogs on Morten Linderud" type="rss" xmlUrl="https://linderud.dev/blog/index.xml" htmlUrl="https://linderud.dev/blog/" description="Recent content in Blogs on Morten Linderud"/>
-      <outline text="bobdahacker blog" type="rss" xmlUrl="https://bobdahacker.com/feed.xml" htmlUrl="https://bobdahacker.com/" description="cybersecurity insights, hacking tutorials, and digital security research"/>
+      <outline text="bobdahacker blog" type="rss" xmlUrl="https://pentester.ca/feed.xml" htmlUrl="https://bobdahacker.com/" description="cybersecurity insights, hacking tutorials, and digital security research"/>
       <outline text="boringSQL | Supercharge your SQL &amp; PostgreSQL powers" type="rss" xmlUrl="https://boringsql.com/atom.xml" htmlUrl="https://boringsql.com/" description="Learn practical SQL &amp; PostgreSQL techniques. Build rock-solid data systems with 'boring' database solutions that deliver reliability without the drama."/>
       <outline text="Bryan Anthonio" type="rss" xmlUrl="https://bryananthonio.com/rss.xml" htmlUrl="https://bryananthonio.com/" description="Bryan Anthonio - Web developer, photographer, and blogger. Welcome to my digital garden!"/>
       <outline text="Bryan Braun - Blog" type="rss" xmlUrl="https://www.bryanbraun.com/rss.xml" htmlUrl="https://www.bryanbraun.com/" description="Making things and sharing what I learn."/>
@@ -96,7 +96,6 @@
       <outline text="Kenno's Open Note" type="rss" xmlUrl="https://blog.khmersite.net/index.xml" htmlUrl="https://blog.khmersite.net/" description="Recent content on Kenno's Open Note"/>
       <outline text="kmcd.dev" type="rss" xmlUrl="https://kmcd.dev/posts/index.xml" htmlUrl="https://kmcd.dev/posts/" description="Recent content on kmcd.dev"/>
       <outline text="ktz." type="rss" xmlUrl="https://blog.ktz.me/rss.xml" htmlUrl="https://blog.ktz.me/" description="Podcaster. Musician. Photographer. Tailscalar."/>
-      <outline text="Lex on Tech" type="rss" xmlUrl="https://lexontech.org/feed" htmlUrl="https://lexontech.org/" description="Indie apps, Apple, op-eds, and more — tech writing from Lex Friedman."/>
       <outline text="Loopwerk" type="rss" xmlUrl="https://www.loopwerk.io/articles/feed.xml"/>
       <outline text="Louwrentius" type="rss" xmlUrl="https://louwrentius.com/feeds/all.atom.xml" htmlUrl="https://louwrentius.com/"/>
       <outline text="Luca Cavallin" type="rss" xmlUrl="https://www.lucavallin.com/feed.xml" htmlUrl="https://www.lucavall.in/" description="Luca Cavallin, Software Engineer at GitHub. I work on distributed systems&#10;      with a focus on developer and infrastructure tooling. My interests include Go,&#10;      Kubernetes, networking, containers, observability, Rust, eBPF, and WebAssembly.&#10;      I like combining systems engineering and developer experience to build tools&#10;      that make it easier to run and scale cloud-native systems. I'm an active&#10;      contributor to open source and I try to share whatever knowledge I have.&#10;      Additionally, I hold the title of Google Developer Expert (GDE) and CNCF Ambassador.&#10;      Outside of work, activities like photography, cycling, cooking on a kamado and cleaning litterboxes keep me occupied."/>
@@ -109,7 +108,6 @@
       <outline text="Miguel Grinberg's Blog" type="rss" xmlUrl="https://blog.miguelgrinberg.com/feed" htmlUrl="https://blog.miguelgrinberg.com/feed"/>
       <outline text="Morten Linderud" type="rss" xmlUrl="https://linderud.dev/index.xml" htmlUrl="https://linderud.dev/" description="Recent content on Morten Linderud"/>
       <outline text="MrBruh's Epic Blog" type="rss" xmlUrl="https://mrbruh.com/index.xml" htmlUrl="https://mrbruh.com/" description="Recent content on MrBruh's Epic Blog"/>
-      <outline text="Neil Panchal" type="rss" xmlUrl="https://neil.computer/rss/" htmlUrl="https://neil.computer/" description="Neil's blog"/>
       <outline text="Neil's blog" type="rss" xmlUrl="https://neilzone.co.uk/index.xml" htmlUrl="https://neilzone.co.uk/" description="Recent content on Neil's blog"/>
       <outline text="Notes from notnotp.com" type="rss" xmlUrl="https://notnotp.com/feed.xml" htmlUrl="https://notnotp.com/" description="Blog entries"/>
       <outline text="Notes on software development" type="rss" xmlUrl="https://notes.eatonphil.com/rss.xml" htmlUrl="http://notes.eatonphil.com/" description="Notes on software development"/>
