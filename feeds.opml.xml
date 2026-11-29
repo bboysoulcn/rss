@@ -2,7 +2,7 @@
 <opml xmlns:frss="https://freshrss.org/opml" version="2.0">
   <head>
     <title>FreshRSS</title>
-    <dateCreated>Mon, 23 Nov 2026 07:30:20 +0800</dateCreated>
+    <dateCreated>Mon, 30 Nov 2026 07:30:43 +0800</dateCreated>
   </head>
   <body>
     <outline text="国内博客">
@@ -146,7 +146,6 @@
       <outline text="Tuan-Anh Tran" type="rss" xmlUrl="https://tuananh.net/feed.xml" htmlUrl="https://tuananh.net/" description="Recent content on Tuan-Anh Tran"/>
       <outline text="TuM'Fatig" type="rss" xmlUrl="https://www.tumfatig.net/index.xml" htmlUrl="https://www.tumfatig.net/" description="Recent content on TuM'Fatig"/>
       <outline text="Tyblog" type="rss" xmlUrl="https://blog.tjll.net/feed.xml" htmlUrl="https://blog.tjll.net/" description="Technology, security, and general blogging"/>
-      <outline text="Tyler Cipriani: blog" type="rss" xmlUrl="https://tylercipriani.com/blog/index.rss" htmlUrl="https://tylercipriani.com/blog/" description="Tyler Cipriani"/>
       <outline text="VelvetShark • Radek Sienkiewicz" type="rss" xmlUrl="https://velvetshark.com/rss.xml" htmlUrl="https://velvetshark.com/" description="Radek's personal website about learnings, challenges, software development, and much more."/>
       <outline text="Verne in GitHub" type="rss" xmlUrl="https://blog.einverne.info/feed.xml" htmlUrl="https://blog.einverne.info/" description="博客内容涵盖多个主题，包括 Jekyll、Linux 命令、编程语言学习笔记、各种产品体验、经验总结等。还深入探讨 Git、Java、Vim、Linux、Android 等技术领域，分享关于 Docker、Go、Spring、开源项目的见解。"/>
       <outline text="Veronica Explains" type="rss" xmlUrl="https://veronicaexplains.net/rss/" htmlUrl="https://veronicaexplains.net/" description="Linux mom, vintage tech enthusiast, nerdy musician."/>
@@ -161,7 +160,7 @@
       <outline text="卡瓦邦噶！" type="rss" xmlUrl="https://www.kawabangga.com/feed" htmlUrl="https://www.kawabangga.com" description="无法自制的人得不到自由。"/>
       <outline text="美团技术团队" type="rss" xmlUrl="http://tech.meituan.com/atom.xml" htmlUrl="https://tech.meituan.com/feed/" description="美团技术团队最近更新内容。"/>
       <outline text="阮一峰的网络日志" type="rss" xmlUrl="http://www.ruanyifeng.com/blog/atom.xml" htmlUrl="http://www.ruanyifeng.com/blog/" description="Ruan YiFeng's Blog"/>
-      <outline text="土豆不好吃" type="rss" xmlUrl="https://dmesg.app/feed" htmlUrl="https://dmesg.app" description="Remember me."/>
+      <outline text="土豆不好吃" type="rss" xmlUrl="https://dmesg.app/rss.xml" htmlUrl="https://dmesg.app" description="Remember me."/>
       <outline text="王登科-DK博客" type="rss" xmlUrl="https://greatdk.com/feed" htmlUrl="https://greatdk.com" description="布洛芬爱好者"/>
       <outline text="crossoverJie's Blog" type="rss" xmlUrl="https://crossoverjie.top/atom.xml" htmlUrl="http://crossoverjie.top/" description="baller"/>
     </outline>
