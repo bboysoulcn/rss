@@ -2,7 +2,7 @@
 <opml xmlns:frss="https://freshrss.org/opml" version="2.0">
   <head>
     <title>FreshRSS</title>
-    <dateCreated>Mon, 30 Nov 2026 07:30:43 +0800</dateCreated>
+    <dateCreated>Mon, 07 Dec 2026 07:30:27 +0800</dateCreated>
   </head>
   <body>
     <outline text="国内博客">
@@ -19,7 +19,6 @@
       <outline text="Computing Life" type="rss" xmlUrl="https://grapeot.me/feeds/atom.xml" htmlUrl="https://grapeot.me/"/>
       <outline text="Luminous' Home" type="rss" xmlUrl="https://luotianyi.vc/feed" htmlUrl="https://luotianyi.vc" description="记录生活中的点滴"/>
       <outline text="Lyc8503's blog" type="rss" xmlUrl="https://blog.lyc8503.net/atom.xml" htmlUrl="https://blog.lyc8503.net/"/>
-      <outline text="Manjusaka" type="rss" xmlUrl="https://www.manjusaka.blog/atom.xml" htmlUrl="https://www.manjusaka.blog/" description="写代码的香港记者"/>
       <outline text="Tags for gitea/act_runner" type="rss" xmlUrl="https://gitea.com/gitea/runner/tags.rss" htmlUrl="https://gitea.com/gitea/act_runner/tags" description="A runner for Gitea based on act."/>
       <outline text="Vincent's Notes" type="rss" xmlUrl="https://missuo.me/index.xml" htmlUrl="https://missuo.me/" description="Recent content on Vincent's Notes"/>
       <outline text="xiaoqing blog" type="rss" xmlUrl="https://midbai.com/index.xml" htmlUrl="https://midbai.com/" description="Share the technology, broadcast me."/>
@@ -37,6 +36,7 @@
       <outline text="Andros Fenollosa Blog" type="rss" xmlUrl="https://en.andros.dev/blog/feed/en/" htmlUrl="http://en.andros.dev/blog/feed/en/" description="Andros's personal blog where he talks about web development, programming, best practices, and software architecture."/>
       <outline text="Asterisk" type="rss" xmlUrl="https://asteriskmag.com/feed" htmlUrl="https://asteriskmag.com/"/>
       <outline text="Austin's Nerdy Things" type="rss" xmlUrl="https://austinsnerdythings.com/feed/" htmlUrl="https://austinsnerdythings.com/" description="Nerding out, one post at a time"/>
+      <outline text="Benjamin Cane — All writing" type="rss" xmlUrl="https://bencane.com/feeds/all.xml" htmlUrl="https://bencane.com/" description="Recent engineering Notes, Articles, and presentations."/>
       <outline text="Binary Igor" type="rss" xmlUrl="https://binaryigor.com/feed.xml" htmlUrl="https://binaryigor.com/" description="Some things are either 0 or I. Deeper and broader thinking on commanding binary machines; for programmers and developers driven not just to implement, but to understand deeply, innovate, design and lead."/>
       <outline text="Blog on Adolfo Ochagavía" type="rss" xmlUrl="https://ochagavia.nl/blog/index.xml" htmlUrl="https://ochagavia.nl/blog/" description="Recent content in Blog on Adolfo Ochagavía"/>
       <outline text="Blog on moddedbear.com" type="rss" xmlUrl="https://moddedbear.com/blog/index.xml" htmlUrl="https://moddedbear.com/blog/" description="Recent content in Blog on moddedbear.com"/>
@@ -89,6 +89,7 @@
       <outline text="Jorijn Schrijvershof Blog (English)" type="rss" xmlUrl="https://jorijn.com/feeds/en.xml" htmlUrl="https://jorijn.com/en/blog/" description="Articles on DevOps, WordPress hosting, cloud infrastructure, and web development by Jorijn Schrijvershof."/>
       <outline text="Josh Comeau's blog" type="rss" xmlUrl="https://www.joshwcomeau.com/rss.xml" htmlUrl="https://www.joshwcomeau.com/" description="Friendly tutorials for developers. Focus on React, CSS, animation, and careers."/>
       <outline text="josh.fail" type="rss" xmlUrl="https://josh.fail/feed.xml" htmlUrl="https://josh.fail/" description="Random thoughts about programming."/>
+      <outline text="Joshua Barretto's Blog" type="rss" xmlUrl="https://blog.jsbarretto.com/rss.xml" htmlUrl="https://blog.jsbarretto.com/" description="A blog"/>
       <outline text="Joshua Rogers’ Scribbles" type="rss" xmlUrl="https://joshua.hu/feed.xml" htmlUrl="https://joshua.hu/" description="Joshua Rogers is an Australian technologist, sysadmin, security engineer, and pentester sharing long-form writeups on hacking, binary web and infra security, programming, technology, politics, and life itself."/>
       <outline text="Julia Evans" type="rss" xmlUrl="https://jvns.ca/atom.xml" htmlUrl="http://jvns.ca/"/>
       <outline text="Justin Garrison's Homepage" type="rss" xmlUrl="https://justingarrison.com/index.xml" htmlUrl="https://justingarrison.com/" description="Recent content in Justin Garrison's Homepage"/>
@@ -192,7 +193,7 @@
       <outline text="Gitea Blog Blog" type="rss" xmlUrl="https://blog.gitea.com/rss.xml" htmlUrl="https://blog.gitea.com/" description="Gitea Blog Blog"/>
       <outline text="HelloGitHub 月刊" type="rss" xmlUrl="https://hellogithub.com/rss" htmlUrl="https://hellogithub.com" description="HelloGitHub 是一个分享有趣、 入门级开源项目的平台。 希望大家能够在这里找到编程的快乐、 轻松搞定问题的技术方案、 大呼过瘾的开源神器， 顺其自然地开启开源之旅。"/>
       <outline text="Kubernetes.io" type="rss" xmlUrl="https://kubernetes.io/feed.xml" htmlUrl="https://kubernetes.io/" description="The Kubernetes blog is used by the project to communicate new features, community reports, and any news that might be relevant to the Kubernetes community."/>
-      <outline text="MikroTik Download" type="rss" xmlUrl="http://www.mikrotik.com/download.rss" htmlUrl="https://mikrotik.com/" description="The newest MikroTik RouterOS releases."/>
+      <outline text="MikroTik Download" type="rss" xmlUrl="https://cdn.mikrotik.com/routeros/latest-stable-and-long-term.rss" htmlUrl="https://mikrotik.com/" description="The newest MikroTik RouterOS releases."/>
       <outline text="Palark | Blog" type="rss" xmlUrl="https://palark.com/blog/feed/" htmlUrl="https://blog.palark.com" description="DevOps &amp; Kubernetes Goodies"/>
       <outline text="piglei" type="rss" xmlUrl="https://www.piglei.com/feeds/latest/" htmlUrl="http://www.zlovezl.cn/" description="Latest posts on piglei's blog website."/>
       <outline text="Piotr's TechBlog" type="rss" xmlUrl="https://piotrminkowski.com/feed/" htmlUrl="https://piotrminkowski.com/" description="Java, Spring, Kotlin, microservices, Kubernetes, containers"/>
